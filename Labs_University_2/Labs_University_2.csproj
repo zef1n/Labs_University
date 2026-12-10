@@ -11,4 +11,8 @@
       <ProjectReference Include="..\Labs_University\Labs_University.csproj" />
     </ItemGroup>
 
+    <ItemGroup>
+      <Compile Remove="ТMain.cs" />
+    </ItemGroup>
+
 </Project>
