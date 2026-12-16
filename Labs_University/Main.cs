@@ -3,6 +3,7 @@ namespace Labs_University;
 
 public class Main
 {
+    
     public double Sum(double[] numbers) {
         var result = 0.0;
         foreach (var elm in numbers) 
