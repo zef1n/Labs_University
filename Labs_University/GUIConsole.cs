@@ -1,19 +1,27 @@
 namespace Labs_University;
 public class GUIConsole
 {
-    public void Console()
+    public int Console()
     {
-        string age = "";
+        int age;
 
-        while (age == "")
+        while (true)
         {
-            System.Console.Write("Сколько тебе лет? ");
-            age = System.Console.ReadLine();
+            System.Console.Write("сколько вам лет? ");
+            string answer = System.Console.ReadLine();
+            
+
+            age = int.Parse(answer);
+
+            if (age >= 0)
+            {
+                break;
+            }
+
+            System.Console.WriteLine("введите целое неотрицательное число");
         }
 
-        if (age != null)
-        {
-            System.Console.WriteLine("Твой возраст: " + age);
-        }
+        System.Console.WriteLine($"ваш возраст: {age}");
+        return age;
     }
 }

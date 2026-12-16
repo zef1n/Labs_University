@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="Labs_University/Labs_University.csproj" />
   <Project Path="Labs_University_2/Labs_University_2.csproj" />
+  <Project Path="Labs_University_3/Labs_University_3.csproj" />
 </Solution>
