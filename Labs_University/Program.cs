@@ -1,9 +1,16 @@
-﻿namespace Labs_University;
+namespace Labs_University;
 
-public class Program
+internal static class Program
 {
-    public static void Main()
+    private static void Main()
     {
-        new GUIConsole().Console();
+        var calculator = new ExtendedCalculator();
+        double[] numbers = [2, 5, 5, 8, 9];
+
+        Console.WriteLine($"сумма: {calculator.Sum(numbers)}");
+        Console.WriteLine($"среднее: {calculator.Average(numbers)}");
+        Console.WriteLine();
+
+        new AgeReader().Read();
     }
 }

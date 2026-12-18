@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
     <PropertyGroup>
         <OutputType>Exe</OutputType>
@@ -9,10 +9,6 @@
 
     <ItemGroup>
       <ProjectReference Include="..\Labs_University\Labs_University.csproj" />
-    </ItemGroup>
-
-    <ItemGroup>
-      <Compile Remove="ТMain.cs" />
     </ItemGroup>
 
 </Project>
